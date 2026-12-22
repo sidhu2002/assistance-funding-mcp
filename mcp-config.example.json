@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "assistance-caseworker": {
+      "command": "C:/path/to/bonterra-takehome/.venv/Scripts/python.exe",
+      "args": ["-m", "assistance_mcp.server"],
+      "env": {
+        "ASSISTANCE_STAFF_ID": "cb-caseworker",
+        "ASSISTANCE_DB_PATH": "C:/path/to/bonterra-takehome/data/assistance.db"
+      }
+    },
+    "assistance-manager": {
+      "command": "C:/path/to/bonterra-takehome/.venv/Scripts/python.exe",
+      "args": ["-m", "assistance_mcp.server"],
+      "env": {
+        "ASSISTANCE_STAFF_ID": "cb-manager",
+        "ASSISTANCE_DB_PATH": "C:/path/to/bonterra-takehome/data/assistance.db"
+      }
+    },
+    "assistance-finance": {
+      "command": "C:/path/to/bonterra-takehome/.venv/Scripts/python.exe",
+      "args": ["-m", "assistance_mcp.server"],
+      "env": {
+        "ASSISTANCE_STAFF_ID": "cb-finance",
+        "ASSISTANCE_DB_PATH": "C:/path/to/bonterra-takehome/data/assistance.db"
+      }
+    }
+  }
+}

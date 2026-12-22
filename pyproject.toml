@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assistance-mcp"
+version = "1.0.0"
+description = "Emergency assistance funding MCP server (take-home exercise)"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp==2.4.0",
+    "pydantic==2.14.4",
+    "anyio==4.16.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "jsonschema==4.26.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
